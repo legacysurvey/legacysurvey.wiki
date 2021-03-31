@@ -1,3 +1,8 @@
-Welcome to the legacysurvey wiki!
+# Legacy Survey
 
-* [DR10](DR10)
+Welcome to the Legacy Survey wiki!
+
+## Data Analyses Information
+
+* Data Release 10
+  - [DR10 plans](DR10)
